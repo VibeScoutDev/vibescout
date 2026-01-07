@@ -1,45 +1,72 @@
 # VibeScout: Clean Up After AI 🧹✨
+![300+ Organic Users](https://img.shields.io/badge/Organic_Users-300%2B-10B981?style=flat-square&logo=open-vsx&logoColor=white)
 
-**Post-generation code intelligence for the AI era.**
-
+### VibeScout: Visual Code Cleaner & Dashboard
 > "AI writes code fast. VibeScout keeps it clean."
 
-VibeScout is a local analysis tool designed to tidy up your codebase after heavy AI generation sessions (Cursor, Windsurf, Copilot). It identifies duplicate CSS styles, redundant functions, and logic clones that bloat your project and confuse your LLMs.
+Stop AI bloat. VibeScout is a **Post-Generation Intelligence** tool that refactors and cleans up duplicate CSS, redundant functions, and logic clones created by LLMs.
+
+**Not using AI?** No problem. Use the dashboards to visualize technical debt and refactor legacy code with confidence.
+
+## Why VibeScout?
+*   **Visual Dashboard**: Interactive graphs and lists make it easy to see what's wrong—no command line needed!
+*   **For Every Workflow**: Optimized for **AI Enabled IDEs** users, but 100% compatible with standard VS Code manual coding.
+*   **Duplicate Detection**: Instantly finds identical CSS rules and Function logic clones across your project.
+*   **Context Optimization**: Shrink your codebase so your LLM has a smaller, cleaner context window to work with.
 
 ---
 
 ## 🚀 Features
 
+### ✨ New: Ignore / Hide Items
+*   **Hide False Positives**: **Gives you full control over your code.** Instantly hide specific duplicates or legacy technical debt to focus on what matters.
+*   **Smart Counting**: Dashboards and the VS Code status bar automatically exclude ignored items from reports.
+
 ### 🎨 StyleScout (CSS/SCSS/LESS)
-![StyleScout Preview](images/stylescoutpreview.png)
+![StyleScout Preview](https://raw.githubusercontent.com/VibeScoutDev/VibeScout/main/images/stylescoutpreview.png)
 *   **Duplicate Detection**: Finds identical CSS rules across different files or within the same file.
-*   **Unused Selectors**: Identifies classes and IDs that are defined but never used in your HTML/Vue/JSX.
-*   **Safe Merges**: Automagically merges duplicate rules that have no conflicts.
-*   **Streaming Scan**: Fast, memory-efficient scanning (uses <50MB RAM even on huge repos!).
+*   **Safe Merges**: Automagically merges duplicate rules.
+*   **Streaming Scan**: Fast, memory-efficient scanning.
 
 ### 🧠 FunctionScout (Python/JS/TS/Go)
-![FunctionScout Preview](images/functionscoutpreview.png)
-*   **Safe Duplicates**: Detects functions with **identical code + identical names** (safe to delete).
-*   **Logic Clones**: Finds functions with **identical logic but different names** (warning flags).
-*   **Batch Cleanup**: Delete redundant functions in one click with "Bottom-Up" safety protocols.
+![FunctionScout Preview](https://raw.githubusercontent.com/VibeScoutDev/VibeScout/main/images/functionscoutpreview.png)
+*   **Logic Clones**: Finds functions with **identical logic but different names**.
+*   **Safe Duplicates**: Detects functions with **identical code + identical names**.
+
+---
+
+## 💎 VibeScout Pro
+Unlock the full power of your workstation with a Professional License.
+
+### 🛡️ Guardian Dashboard
+![Guardian Preview](https://raw.githubusercontent.com/VibeScoutDev/VibeScout/main/images/guardianpreview.png)
+*   **Vibe Health Score**: Real-time 0-100 score tracking your codebase cleanliness.
+*   **Live Timeline**: Persistent log of every optimization event (Saved Lines, Merges, Alerts).
+
+### ⚡ Power Features
+*   **Live Status Sync**: **See errors as you go.** The extension keeps live update of your codebase so you don't need to manually check the dashboard.
+![Live Status Bar](https://raw.githubusercontent.com/VibeScoutDev/VibeScout/main/images/livestatusbar.png)
+*   **Enterprise Languages**: Unlocks logic scanning for **Java**, **Ruby**, **PHP**, and **Rust**.
+*   **Batch Automation**: Unlock the **"Optimize All"** button to fix hundreds of issues in one click.
 
 ---
 
 ## 🛠️ Installation & Setup
 
 1.  **Install the Extension**: Download VibeScout from the marketplace (or sideload the `.vsix`).
-2.  **Open Dashboard**: Click the VibeScout icon in the sidebar or run `VibeScout: Open Dashboard` from the command palette.
-3.  **Enjoy Free Features**: 
-    *   **Core features are currently 100% FREE!** 🎁
-    *   No license key required for the current version.
-    *   *(Stay tuned: Advanced premium features will be arriving in future updates!)*
+2.  **Start Server**: VibeScout is now **OFF by default** to save resources. Click the `VibeScout` status bar icon to manage the server.
+3.  **Open Dashboard**: Click the `VibeScout` status bar icon again or run `Open Dashboard` to see your report.
+4.  **Enjoy Features**: 
+    *   **Analysis & Single Fixes**: Free for everyone.
+    *   **Pro Upgrade**: "Optimize All" (Batch Automation) and Workspace History require a license.
+    *   **License Sync**: Enter your key in the Hub once, and it automatically syncs to VS Code.
 
 ---
 
 ## 🔒 Privacy & Security
 
 *   **Local-First Architecture**: Your code **never** leaves your machine. 
-*   **Offline Capable**: The scanning engine (`vibescout.exe`) runs entirely on your localhost.
+*   **Offline Capable**: The scanning engine runs entirely on your localhost.
 *   **No Cloud Uploads**: We do not train on your code.
 
 ---
@@ -54,21 +81,13 @@ The server process is tied to your VS Code session. If it stops responding:
 
 **How do I open it manually?**
 *   **VS Code Command**: Press `Ctrl + Shift + P` -> Type `VibeScout: Open Dashboard`.
-*   **Browser**: Visit `http://localhost:8001/hub.html` (Note: The port may vary if 8001 is busy. Check `.vscode/vibescout.json` for the active port).
+*   **Browser**: Visit `http://localhost:8001/hub.html` (Note: The port may vary if 8001 is busy. Check **Status Bar** `🚀 VibeScout: 8001` for the active port).
 
 ---
 
-Built with ❤️ to enhance your Vibe Experience and enable peak laziness.
+# For **Cursor, Windsurf, Copilot, Antigravity, and any other AI enabled IDE**
 
----
-
-**For Vibe Coders:**  
-> This section is designed for your AI assistant. Expand the guide below, copy the content, and paste it into your chat with **Claude**, **ChatGPT**, or your favorite model's chat to teach them how to automatically clean your code using VibeScout's API.
-
-## 🤝 For AI Agents
-Are you an Agent (Claude, ChatGPT, etc.)? 
-
-Below is the full technical documentation for interfacing with the VibeScout local API programmatically.
+> This section below is designed for your AI assistant. Expand the guide below, copy the content, and paste it into your chat with **Claude**, **ChatGPT**, or your favorite model's chat to teach them how to automatically clean your code using VibeScout's API.
 
 <details>
 <summary><strong>🤖 Click here for the AI Integration Guide</strong></summary>
@@ -84,7 +103,7 @@ StyleScout is a local analysis server that scans a project directory to identify
 
 AI Agents can use the API to programmatically "clean up" a codebase by scanning for issues and applying safe batch fixes.
 
-**Base URL**: `http://localhost:8001` (Note: Port may vary if 8001 is busy. Check `.vscode/vibescout.json` for the active port).
+**Base URL**: `http://localhost:8001` (Note: Port may vary if 8001 is busy. Check active port in VS Code Status Bar).
 **Authentication**: None required for the current free version. (Header `X-License-Key` is optional).
 
 ---
@@ -266,8 +285,12 @@ Deletes specific redundant function definitions. This API is designed to be "Lin
 {
   "root": "relative/path/to/scan",
   "deletes": [
-    { "file": "utils.py", "line": 50 },
-    { "file": "utils.py", "line": 90 }
+    { 
+        "file": "utils.py", 
+        "line": 50, 
+        "hash": "abc1234",          // Recommended: ensures data consistency
+        "name": "redundant_helper"  // Recommended: disambiguates same-line clones
+    }
   ]
 }
 ```
@@ -303,7 +326,8 @@ def clean_logic_duplicates():
     if 'duplicates' in data:
         for group in data['duplicates']:
             # Filter for Safe instances only
-            safe_instances = [i for i in group['instances'] if 'SAFE' in i.get('tags', [])]
+            # 'DUPLICATE' tag = Same Name + Same Logic (Safe to remove)
+            safe_instances = [i for i in group['instances'] if 'DUPLICATE' in i.get('tags', [])]
             
             # 3. PRESERVE ONE POLICY
             if len(safe_instances) > 1:
@@ -312,7 +336,12 @@ def clean_logic_duplicates():
                 
                 # Queue all except the first one for deletion
                 for inst in safe_instances[1:]:
-                    to_delete.append({"file": inst['file'], "line": inst['line']})
+                    to_delete.append({
+                        "file": inst['file'], 
+                        "line": inst['line'],
+                        "hash": group['hash'],  # Pass Hash
+                        "name": inst['name']    # Pass Name
+                    })
     
     if not to_delete:
         print("Codebase is clean.")
@@ -327,3 +356,10 @@ def clean_logic_duplicates():
     print("Cleanup Complete:", res.json())
 ```
 </details>
+
+## 🐛 Feedback & Support
+
+Found a bug or have a feature request?
+- **Report Issues**: Open an issue on our [GitHub Repository](https://github.com/VibeScoutDev/VibeScout/issues)
+- **Contact Support**: Email us at [vibescoutpr@gmail.com](mailto:vibescoutpr@gmail.com)
+- **Twitter**: Follow [@VibeScoutDev](https://x.com/VibeScoutDev) for updates.
